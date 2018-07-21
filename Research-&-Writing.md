@@ -11,6 +11,7 @@ Collection of research & articles written on the topic to read, learn from, cite
 [[MIT Tech Review] Inspecting Algorithms for Bias](https://www.technologyreview.com/s/607955/inspecting-algorithms-for-bias/)
 
 ['The Algorithms aren't Biased, We Are'](https://medium.com/mit-media-lab/the-algorithms-arent-biased-we-are-a691f5f6f6f2)
+
 [[Fortune] Unmasking A.I's Bias Problem](http://fortune.com/longform/ai-bias-problem/)
 
 [[IBM] AI & Bias](https://www.research.ibm.com/5-in-5/ai-and-bias/)
