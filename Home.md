@@ -1,1 +1,3 @@
 **Survival of the Fittest**
+
+Survival of the Fittest is a web simulation of how blind usage of algorithms in hiring practices can reinforce workforce inequality. It aims to break down the barrier between internet users and the technologies behind building the internet (particularly AI and ML), by giving them an understanding of how decisions made by developers directly impact the decisions produced by algorithms. 
