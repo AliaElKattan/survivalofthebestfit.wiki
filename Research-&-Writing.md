@@ -1,6 +1,7 @@
 Collection of research & articles written on the topic to read, learn from, cite, and refer back to:
 
 [AI Now 2017 Report](https://ainowinstitute.org/AI_Now_2017_Report.pdf)
+
 [Machine Bias by ProPublica](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
 
 [[McKinsey] Controlling Machine Learning Algorithms and their Biases](https://www.mckinsey.com/business-functions/risk/our-insights/controlling-machine-learning-algorithms-and-their-biases)
