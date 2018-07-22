@@ -1,12 +1,13 @@
 Collection of research & articles written on the topic to read, learn from, cite, and refer back to:
 # Recruitment & Bias
 ### Articles
-[[FT] Unconscious bias hinders diversity recruitment](https://www.ft.com/content/b6065b00-d340-11e6-b06b-680c49b4b4c0)<br>
+* [[FT] Unconscious bias hinders diversity recruitment](https://www.ft.com/content/b6065b00-d340-11e6-b06b-680c49b4b4c0)<br>
 ### Research Papers
-[Hiring Strategies, Racial Bias, and Inner-City Workers](https://academic.oup.com/socpro/article-abstract/38/4/433/1611541)<br>
-[Effects of Facial Attractiveness, Gender, and Competence of Applicants on Job Recruitment](https://econtent.hogrefe.com/doi/abs/10.1024/1421-0185.68.1.33)<br>
-[Tackling Unconscious Bias in Hiring Practices](https://heinonline.org/HOL/LandingPage?handle=hein.journals/nylr82&div=28&id=&page=)
-[The Effects of Sex and Gender on Recruitment](https://journals.aom.org/doi/abs/10.5465/amr.1987.4306737)
+* [Hiring Strategies, Racial Bias, and Inner-City Workers](https://academic.oup.com/socpro/article-abstract/38/4/433/1611541)<br>
+* [Effects of Facial Attractiveness, Gender, and Competence of Applicants on Job Recruitment](https://econtent.hogrefe.com/doi/abs/10.1024/1421-0185.68.1.33)<br>
+* [Tackling Unconscious Bias in Hiring Practices](https://heinonline.org/HOL/LandingPage?handle=hein.journals/nylr82&div=28&id=&page=)<br>
+* [The Effects of Sex and Gender on Recruitment](https://journals.aom.org/doi/abs/10.5465/amr.1987.4306737)
+* [Are Emily and Greg More Employable than Lakisha and Jamal? A Field Experiment on Labor Market Discrimination](https://www.google.ae/search?q=nber+experiment+white+sounding+names&rlz=1C1GCEB_enAE797AE797&oq=nber+experiment+white+sounding+names&aqs=chrome..69i57j69i60l5.3153j0j7&sourceid=chrome&ie=UTF-8)
 
 # Algorithmic Bias
 ### Articles
