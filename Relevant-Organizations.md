@@ -5,3 +5,5 @@ A list of organizations/groups working in the field to reach out to/follow/learn
 [Algorithmic Justice League](https://www.ajlunited.org/)
 
 [ProPublica](https://www.propublica.org/series/machine-bias/p2)
+
+[MIT Center for Civic Media](https://civic.mit.edu/)
