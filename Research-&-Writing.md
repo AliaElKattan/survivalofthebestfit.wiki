@@ -1,6 +1,7 @@
 Collection of research & articles written on the topic to read, learn from, cite, and refer back to:
 
-## Articles
+# Algorithmic Bias
+### Articles
 * [AI Now 2017 Report](https://ainowinstitute.org/AI_Now_2017_Report.pdf)<br>
 * [Machine Bias by ProPublica](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)<br>
 * [[McKinsey] Controlling Machine Learning Algorithms and their Biases](https://www.mckinsey.com/business-functions/risk/our-insights/controlling-machine-learning-algorithms-and-their-biases)<br>
@@ -15,7 +16,10 @@ Collection of research & articles written on the topic to read, learn from, cite
 * [Mozilla's Internet Health Report 2018](https://internethealthreport.org/2018/)<br>
 ** [IHR 18: Intelligent Machines Aren't Always Right](https://internethealthreport.org/2018/intelligent-machines-arent-always-right/)
 
-## Research Papers
+### Research Papers
 * [Addressing bias in machine learning algorithms: A pilot study on emotion recognition for intelligent systems](https://ieeexplore.ieee.org/document/8025197/)<br>
 * [Ethics and Bias in Machine Learning: A Technical Study of What Makes Us “Good”](https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1042&context=jj_etds)<br>
 
+# Solutions/Steps Forward
+
+* [[HBR] Liberal Arts Majors are the Future of the Tech Indsutry](https://hbr.org/2017/07/liberal-arts-in-the-data-age):on including non-tech experts in tech's decision making processes <br>
