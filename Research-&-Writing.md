@@ -31,4 +31,4 @@ Collection of research & articles written on the topic to read, learn from, cite
 
 # Solutions/Steps Forward
 
-* [[HBR] Liberal Arts Majors are the Future of the Tech Indsutry](https://hbr.org/2017/07/liberal-arts-in-the-data-age):on including non-tech experts in tech's decision making processes <br>
+* [[HBR] Liberal Arts Majors are the Future of the Tech Indsutry](https://hbr.org/2017/07/liberal-arts-in-the-data-age): on including non-tech experts in tech's decision making processes <br>
