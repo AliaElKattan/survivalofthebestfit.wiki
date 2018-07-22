@@ -5,5 +5,5 @@ A collection of projects that inspire our work - to learn from and reference:
 
 
 ### Simulations
-[Papers, Please](http://papersplea.se/)
+[Papers, Please](http://papersplea.se/)<br>
 [Moral Machine](http://moralmachine.mit.edu/)
