@@ -1,9 +1,8 @@
 A list of organizations/groups working in the field to reach out to/follow/learn from:
 
 - [AI Now Institute](https://ainowinstitute.org)
-
 - [Algorithmic Justice League](https://www.ajlunited.org/)
-
 - [ProPublica](https://www.propublica.org/series/machine-bias/p2)
-
 - [MIT Center for Civic Media](https://civic.mit.edu/)
+- [Harvard Berkman Klein Center for Internet & Society](https://cyber.harvard.edu/about)
+- [Data & Society](https://datasociety.ne)
