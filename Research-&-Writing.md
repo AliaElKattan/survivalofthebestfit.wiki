@@ -1,6 +1,14 @@
 Collection of research & articles written on the topic to read, learn from, cite, and refer back to:
+## Recruitment & Bias
+### Articles
+[[FT] Unconscious bias hinders diversity recruitment](https://www.ft.com/content/b6065b00-d340-11e6-b06b-680c49b4b4c0)<br>
+### Research Papers
+[Hiring Strategies, Racial Bias, and Inner-City Workers](https://academic.oup.com/socpro/article-abstract/38/4/433/1611541)<br>
+[Effects of Facial Attractiveness, Gender, and Competence of Applicants on Job Recruitment](https://econtent.hogrefe.com/doi/abs/10.1024/1421-0185.68.1.33)<br>
+[Tackling Unconscious Bias in Hiring Practices](https://heinonline.org/HOL/LandingPage?handle=hein.journals/nylr82&div=28&id=&page=)
+[The Effects of Sex and Gender on Recruitment](https://journals.aom.org/doi/abs/10.5465/amr.1987.4306737)
 
-# Algorithmic Bias
+## Algorithmic Bias
 ### Articles
 * [AI Now 2017 Report](https://ainowinstitute.org/AI_Now_2017_Report.pdf)<br>
 * [Machine Bias by ProPublica](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)<br>
@@ -20,6 +28,6 @@ Collection of research & articles written on the topic to read, learn from, cite
 * [Addressing bias in machine learning algorithms: A pilot study on emotion recognition for intelligent systems](https://ieeexplore.ieee.org/document/8025197/)<br>
 * [Ethics and Bias in Machine Learning: A Technical Study of What Makes Us “Good”](https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1042&context=jj_etds)<br>
 
-# Solutions/Steps Forward
+## Solutions/Steps Forward
 
 * [[HBR] Liberal Arts Majors are the Future of the Tech Indsutry](https://hbr.org/2017/07/liberal-arts-in-the-data-age):on including non-tech experts in tech's decision making processes <br>
