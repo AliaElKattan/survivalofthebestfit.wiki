@@ -24,7 +24,7 @@ _I thought about two visual approaches to make users decide about CVs, I attache
 #### 7. Algorithm simulation
 * I'm still struggling how to represent machine choices in real time. I thought the algorithm simulation would look the same as the simulation at the beginning of the article to establish a visual connection between the choices made by humans and choices made by computers. So what you'd see is a fast, animated process (e.g. you see CV's flash in front of you for a bit and than a statement signals how the machine decided'). I think it would be super useful to give users an option to stop the algorithm and examine how those choices are made. For example, you see a CV, the algorithm makes a choice, but you stop the simulation and you can see what parameters were considered in the choice, and the weight of those algorithms (e.g. reliablity: 73%, talent: 45%, education: 94%).
 
-#### 7. Human-machine comparison + epilogue
+#### 8. Human-machine comparison + epilogue
 * The last part features a comparison of the choices you made and the choices the algorithm made, ideally on same CV's. So for instance, you see two copies of Sally's CV's, which you evaluated at the beginning of the article, and under one copy you see your choice, and under the other one you see the computer's choice. You can also see the overall agreement in judgments between you and the computers. Regardless of the amount of agreement, we make a case that constructing imbuing algorithms with values is a super delicate process, during which biases can emerge, or are exacerbated, or values are misrepresented and twisted, to the detriment of those who are targeted by the algorithms.
 
 <hr />
