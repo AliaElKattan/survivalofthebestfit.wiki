@@ -2,7 +2,7 @@ There's two things in this article:
 * [Article Flow in words](https://github.com/AliaElKattan/survivalofthefittest/wiki/Visual-prototype-%5BV1%5D#article-flow)
 * [Visual manifestation of the decision-making simulations](https://github.com/AliaElKattan/survivalofthefittest/wiki/Visual-prototype-%5BV1%5D#simulation-visual-manifestation)
 
-### Comments
+## Comments
 [add comments here]
 
 # Article flow 
