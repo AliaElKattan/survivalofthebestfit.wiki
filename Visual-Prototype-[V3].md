@@ -21,7 +21,7 @@ _Survival of the Best Fit_ is structured as a web simulation accompanied with ex
 
 ## Experience flow
 
-### Introduction
+### 1. Introduction
 Survival of the Best Fit discusses issues concerning artificial intelligence through an example of machine learning algorithms used during the hiring process. Broadly, the simulation is divided into two parts. The first part exposes job hiring as an act of balanced, and often quite difficult, assessment and decision-making. The second part focuses on machine analogues of human decision-making and the implications of deferring human decisions to algorithms.   
 Our goal in the introductory part is to underscore the impact hiring decisions have on our lives, and reveal the complexity of decision-making required to make hiring choices that commit to fairness, openness, and equal opportunity for all.   
 
@@ -33,12 +33,12 @@ _Users are asked indicate their professional interest_
 ![Introduction - opening paragraph](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/process/visual-prototypes/img/v3/Intro-text.png) .  
 _The opening paragraph is tailored to users' preferences._
 
-### Users make hiring choices
+### 2. Users make hiring choices
 
-### Primer to machine learning and the use of algorithms in hiring
+### 3. Primer to machine learning and the use of algorithms in hiring
 
-### Users build training data for their own hiring algorithm
+### 4. Users build training data for their own hiring algorithm
 
-### Comparison of human and machine choices
+### 5. Comparison of human and machine choices
 
-### Conclusion
+### 6. Conclusion
