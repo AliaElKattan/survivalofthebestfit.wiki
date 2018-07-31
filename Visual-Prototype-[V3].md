@@ -27,10 +27,10 @@ Our goal in the introductory part is to underscore the impact hiring decisions h
 
 The piece would begin by asking users to express their professional interest in a dropdown form. Upon completing the form a paragraph of text would be revealed, tailored to the users' field of interest. Later, users are asked to evaluate sample CV's that also reflect their professional interest.
 
-![Introduction -  Dropdown Form](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/process/visual-prototypes/img/v3/Components%20-%20FirstQuestionDropdown-Expanded.png) .  
+![Introduction -  Dropdown Form](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/ux-process/visual-prototypes/img/v3/Components%20-%20FirstQuestionDropdown-Expanded.png) .  
 _Users are asked indicate their professional interest_
 
-![Introduction - opening paragraph](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/process/visual-prototypes/img/v3/Intro-text.png) .  
+![Introduction - opening paragraph](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/ux-process/visual-prototypes/img/v3/Intro-text.png) .  
 _The opening paragraph is tailored to users' preferences._
 
 ### 2. Users make hiring choices
