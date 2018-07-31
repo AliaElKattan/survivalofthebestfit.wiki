@@ -34,6 +34,8 @@ _Users are asked indicate their professional interest_
 _The opening paragraph is tailored to users' preferences._
 
 ### 2. Users make hiring choices
+Whereas many professionals have only took part in interviews as _interviewees_, we want to expose the perspective of those who sit at the other side of the table, that is, the interviewers. To be able to make informed assessments of what it means to relegate parts of human choices to algorithms, we want to make users experience the process of choosing the right candidate for hire. To that end, _Survival of the Best Fit_ presents users with a task to evaluate virtual applicants' CV's and decide who will be invited to the interview, based on the users' own notions about what constitutes a successful candidate.
+[simulation]
 
 ### 3. Primer to machine learning and the use of algorithms in hiring
 
