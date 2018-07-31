@@ -35,7 +35,9 @@ _The opening paragraph is tailored to users' preferences._
 
 ### 2. Users make hiring choices
 Whereas many professionals have only took part in interviews as _interviewees_, we want to expose the perspective of those who sit at the other side of the table, that is, the interviewers. To be able to make informed assessments of what it means to relegate parts of human choices to algorithms, we want to make users experience the process of choosing the right candidate for hire. To that end, _Survival of the Best Fit_ presents users with a task to evaluate virtual applicants' CV's and decide who will be invited to the interview, based on the users' own notions about what constitutes a successful candidate.
-[simulation]
+
+![Hiring process simulation](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/ux-process/visual-prototypes/img/v3/office_view/deskview1.JPG)
+_Users are tasked with choosing candidates that get invited to an interview. The simulation is set in an office environment, with a pile of CV's scrambled on the office desk. Individual CV's come into view after the user chooses one from the desk pile. Users can either accept the applicant's CV, reject it, or hold off their decision until later. To accept an applicant, one has to drag the selected CV to a box on the desk in the left part of the screen. To reject the applicant, the CV has to be dragged to the right side of the screen, landing in the trash bin placed next to the desk. Having to drag CV's around the screen surface between and acceptance box and a trash give rise to an embodied interaction designed to emphasize the impact of hiring choices and their underlying reasoning._
 
 ### 3. Primer to machine learning and the use of algorithms in hiring
 
