@@ -1,7 +1,7 @@
-# User Experience Overview
+# Survival of the Best Fit: User Experience
 _Survival of the Best Fit_ is structured as a web simulation accompanied with explanatory text.
 
-# Experience flow: outline
+## Experience outline
 1. Introduction
 2. Users make hiring choices
 3. Primer to machine learning and the use of algorithms in hiring
@@ -11,14 +11,15 @@ _Survival of the Best Fit_ is structured as a web simulation accompanied with ex
 
 <hr />
 
-# User experience
-## Introduction
+## Experience flow
+### Introduction
 
-## Users make hiring choices
+### Users make hiring choices
 
-## Primer to machine learning and the use of algorithms in hiring
+### Primer to machine learning and the use of algorithms in hiring
 
-## Users build training data for their own hiring algorithm
+### Users build training data for their own hiring algorithm
 
-## Comparison of human and machine choices
-## Conclusion
+### Comparison of human and machine choices
+
+### Conclusion
