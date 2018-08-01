@@ -15,7 +15,7 @@
 * What do you think are the most difficult things from an employer perspective in hiring?
 * Do you think there is a flood of online applications to companies?
 
-### Knowldge of automation in hiring
+### Knowledge of automation in hiring
 * How do you think are computers used in hiring?
 * What do you know about machine learning?
 (If subject knows about them) 
@@ -24,5 +24,6 @@
 
 
 ### UX testing
-* Show mock ups and concept. What do they think? Remeber what questions they ask back! * * * Those are the places where we can improve.
+* Show mock ups and concept. What do they think? 
+* Remember what questions they ask back! Those are the places where we can improve.
 * Ask what they learned? Or any feedback?
