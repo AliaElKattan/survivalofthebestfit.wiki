@@ -50,6 +50,9 @@ Upon completing the training phase, user will see a loading animation that will 
 ![Training phase sample statement](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/ux-process/visual-prototypes/img/v3/TrainingPhase.png) .  
 _A set of statements will be used to determine the way the hiring algorithm will make its choices. By agreeing or disagreeing to the presented statements, users will be able to steer the algorithm's decision-making to their own preferences._
 
+![Loading animation will represent the working of the hiring algorithm](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/ux-process/visual-prototypes/img/v3/Components%20-%20Progress%20Bar.png)
+_After users respond to training data statements, a loading animation will represent the ongoing CV's processing performed by the hiring algorithm_
+
 ### 5. Comparison of human and machine choices
 <p align="center">
   <img align="center" width="100" height="100" src="http://www.fillmurray.com/100/100" display="block">
