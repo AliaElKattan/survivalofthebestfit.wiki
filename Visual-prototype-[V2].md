@@ -51,4 +51,6 @@ One way to go about visualizing decision-making would also be to make a 2D/3D of
 * when you click a CV from the pile on the desk, you see it from up close, so you can read the details, see the image of the applicant, decide whether you're accepting or rejecting them
 ![](https://github.com/AliaElKattan/survivalofthefittest/blob/master/ux-process/visual-prototypes/img/v2/desk2.jpg)
 
+### Note
+For the more recent version of our visual prototype, please check our [User Experience page](https://github.com/AliaElKattan/survivalofthebestfit/wiki/User-Experience).
 
