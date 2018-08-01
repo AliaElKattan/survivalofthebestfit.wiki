@@ -27,3 +27,17 @@
 * Show mock ups and concept. What do they think? 
 * Remember what questions they ask back! Those are the places where we can improve.
 * Ask what they learned? Or any feedback?
+
+---------------------
+Our two main findings were that everyone is skeptical about algorithms evaluating applicants, and that people don’t know many automation techniques in hiring. As a response to these two findings, we’ll hope to provide evidence that many existing automated solutions can be effective but they’re hard to create. We don’t want to create more distrust, we wish to motivate people to understand and demand better systems. 
+
+### Some edited summaries of interviews:
+** Age 24, medical profession **
+The medical profession is a low turnover industry, and involves a lot human elements, therefore hiring is done by headhunters and recruiters. The subject likes ease of application through online interfaces but believes machine evaluation is only used by top tech companies, others just do basic filtering. Subject believes CVs or anything other than multiple choice questions cannot be evaluated by computers. Existing bias in his profession is for language skills and country of origin. If the subject were a recruiter, he’d care most about the applicants’ practical training. The subject has firm understanding of machine learning, but wasn’t aware of the black box problem or the issue of biased training data. The subject found it fascinating. Subject believes automation in professions with high turnover and without many skill requirements is necessary. 
+
+** Age 55, semi-skilled engineer **
+The subject hired a few people every year, but until recently it happened mainly through local media such as newspapers. Nowadays they send out an application and a questionnaire. The subject loves this because it is faster and easier to evaluate. He’d like to think that the only thing that matters is the fitness for the job. The hardest thing is to make a decision about similarly qualified people in the final round. You never know who will succeed. Is somewhat aware of machine learning but thinks it’s an intelligent system that learns. The subject can only imagine some basic rule based algos being applied to hiring, but thinks it would be great if you could filter people first and then pass good candidates to people for evaluation.
+
+** Age 22, software engineer **
+Applied to several dozens of jobs. Believes that employers are flooded with applications, and therefore most applications aren’t even looked at. Acceptance rates for some positions are 1%, so how do you choose the right candidate? Subject thinks there is a systematic bias for wealthy people more than anything else. Subject would look at experience and projects first in an application then maybe school attended. Subject is knowledgeable in machine learning and is highly skeptical of applications such as Hirevue. He’d prefer to be evaluated by people, but the volume is too high for that. His feedback was that getting the machine learning bit of the project right will take the most time. 
+
