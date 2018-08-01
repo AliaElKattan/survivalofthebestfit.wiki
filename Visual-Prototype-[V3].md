@@ -54,8 +54,12 @@ _A set of statements will be used to determine the way the hiring algorithm will
 _After users respond to training data statements, a loading animation will represent the ongoing CV's processing performed by the hiring algorithm_
 
 ### 5. Comparison of human and machine choices
-<p align="center">
-  <img align="center" width="100" height="100" src="http://www.fillmurray.com/100/100" display="block">
-</p>
+The main issue discussed by _Survival of the Best Fit_ is the risk that machine learning algorithms either propel existing biases of its creators, or distort the intentions of developers even if the latter are genuinely committed to fair outcomes of the applications they are building. We want to highlight this risk by comparing the choices conducted by the users with the choices performed by the hiring algorithm. After the hiring algorithm is done processing applicant's CV's, users can see the overall agreement in decision-making, as well as a more granular view of the decisions made by users and the algorithm they primed. To remove the usual cloak of secrecy surrounding the inner workings of machine learning algorithms, we will allow the users to inspect individual algorithm choices. Upon clicking on the CV's assessed by the hiring algorithm, a list of weighted parameters taken into account by the algorithm will come into view. 
+Whereas we deliberately 'hide' the algorithm behind a loading animation earlier in the experience to shed light to the 'black-box' problem, we ultimately believe that making the behind-the-scenes of A.I. applications more visible and accessible to a lay audience will increase the users' engagement with the topic and their willingness to take actions with respect to issues related to A.I. applications in the future.
+
+![Decision-making comparison between users and the algorithms they helped construct](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/ux-process/visual-prototypes/img/v3/Components%20-%20ChoiceComparison.png)
+
+
 
 ### 6. Conclusion
+After comparing their choices to those of the hiring algorithm, users will be given a summary of the issues they explored first-hand by means of a series interactions throughout the experience. In addition, the concluding part will feature a list of useful resources for further engagement with the topic at hand
