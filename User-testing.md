@@ -36,7 +36,7 @@ Our two main findings were that everyone is skeptical about algorithms evaluatin
 
 The medical profession is a low turnover industry, and involves a lot human elements, therefore hiring is done by headhunters and recruiters. The subject likes ease of application through online interfaces but believes machine evaluation is only used by top tech companies, others just do basic filtering. Subject believes CVs or anything other than multiple choice questions cannot be evaluated by computers. Existing bias in his profession is for language skills and country of origin. If the subject were a recruiter, he’d care most about the applicants’ practical training. The subject has firm understanding of machine learning, but wasn’t aware of the black box problem or the issue of biased training data. The subject found it fascinating. Subject believes automation in professions with high turnover and without many skill requirements is necessary. 
 
-**Age 55, semi-skilled engineer**
+**Age 55, blue-collar worker**
 
 The subject hired a few people every year, but until recently it happened mainly through local media such as newspapers. Nowadays they send out an application and a questionnaire. The subject loves this because it is faster and easier to evaluate. He’d like to think that the only thing that matters is the fitness for the job. The hardest thing is to make a decision about similarly qualified people in the final round. You never know who will succeed. Is somewhat aware of machine learning but thinks it’s an intelligent system that learns. The subject can only imagine some basic rule based algos being applied to hiring, but thinks it would be great if you could filter people first and then pass good candidates to people for evaluation.
 
