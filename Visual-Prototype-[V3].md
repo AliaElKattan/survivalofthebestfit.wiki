@@ -43,11 +43,16 @@ _Users are tasked with choosing candidates that get invited to an interview. The
 After having users conduct the hiring process, the experience shifts focus to hiring choices performed by machine learning algorithms. To establish a shared terminology and conceptual understanding of the issues at stake, an introduction to machine learning and A.I. in lay terms will be included in the experience, with the help of visual aids. In addition, we will motivate the use of hiring algorithms as an example to discuss issues pertaining to machine learning more broadly.
 
 ### 4. Users build training data for their own hiring algorithm
-Once a conceptual framework for evaluating the virtues and downsides of A.I. applications is established, users will be asked to build their own training data for a custom hiring algorithm that will later be used to pick successful candidates, just like the users did previously. The training phase will consist of statements about the characteristics of successful candidates. By indicating the degree of their dis/agreement with the statements, users will prime the hiring algorithm according to their own values and preferences.
+Once a conceptual framework for evaluating the virtues and downsides of A.I. applications is established, users will be asked to build their own training data for a custom hiring algorithm that will later be used to pick successful candidates, just like the users did previously. The training phase will consist of statements about the characteristics of successful candidates. By indicating the degree of their dis/agreement with the statements, users will prime the hiring algorithm according to their own values and preferences.   
+
+Upon completing the training phase, user will see a loading animation that will represent the working of the hiring algorithm. An opaque representation of work such as a loading animation is chosen deliberately to allude to the so-called black box problem in A.I. applications, wherein the actual algorithmic decision making is hidden from the developers themselves.
 
 ![Training phase sample statement](https://github.com/AliaElKattan/survivalofthebestfit/blob/master/ux-process/visual-prototypes/img/v3/TrainingPhase.png) .  
-_A set of statements will be used to determine the way the hiring algorithm will make its choices. By agreeing or disagreeing to the presented statements, users will be able to steer the algorithm's decision-making to their own preferences.
+_A set of statements will be used to determine the way the hiring algorithm will make its choices. By agreeing or disagreeing to the presented statements, users will be able to steer the algorithm's decision-making to their own preferences._
 
 ### 5. Comparison of human and machine choices
+<p align="center">
+  <img align="center" width="100" height="100" src="http://www.fillmurray.com/100/100" display="block">
+</p>
 
 ### 6. Conclusion
