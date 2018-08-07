@@ -1,4 +1,4 @@
-A list of organizations/groups working in the field to reach out to/follow/learn from:
+A continuously updated list of organizations/groups working in the field to reach out to/follow/learn from:
 
 - [AI Now Institute](https://ainowinstitute.org)
 - [Algorithmic Justice League](https://www.ajlunited.org/)
