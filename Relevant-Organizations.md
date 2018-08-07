@@ -7,3 +7,4 @@ A list of organizations/groups working in the field to reach out to/follow/learn
 - [MIT Center for Civic Media](https://civic.mit.edu/)
 - [Harvard Berkman Klein Center for Internet & Society](https://cyber.harvard.edu/about)
 - [Data & Society](https://datasociety.ne)
+- [Tech & Society Solutions Lab](https://www.omidyar.com/our-work/tech-and-society-solutions-lab)
