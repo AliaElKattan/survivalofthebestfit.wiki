@@ -1,4 +1,4 @@
-Collection of research & articles written on the topic to read, learn from, cite, and refer back to:
+A continuously updated collection of the work we're looking at - including research & articles written on the topic to read, learn from, cite, and refer back to:
 # Recruitment & Bias
 ### Articles
 * [[FT] Unconscious bias hinders diversity recruitment](https://www.ft.com/content/b6065b00-d340-11e6-b06b-680c49b4b4c0)<br>
