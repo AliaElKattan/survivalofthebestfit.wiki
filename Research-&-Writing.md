@@ -10,7 +10,8 @@ Collection of research & articles written on the topic to read, learn from, cite
 * [Are Emily and Greg More Employable than Lakisha and Jamal? A Field Experiment on Labor Market Discrimination](https://www.google.ae/search?q=nber+experiment+white+sounding+names&rlz=1C1GCEB_enAE797AE797&oq=nber+experiment+white+sounding+names&aqs=chrome..69i57j69i60l5.3153j0j7&sourceid=chrome&ie=UTF-8)
 
 # Algorithmic Bias
-### Articles
+### Articles & Reports
+* [Ethical OS Toolkit](https://ethicalos.org/wp-content/uploads/2018/08/Ethical-OS-Toolkit.pdf) - refer to page 43 for Risk Zone 4: Machine Ethics & Algorithmic Bias<br>
 * [AI Now 2017 Report](https://ainowinstitute.org/AI_Now_2017_Report.pdf)<br>
 * [Machine Bias by ProPublica](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)<br>
 * [[McKinsey] Controlling Machine Learning Algorithms and their Biases](https://www.mckinsey.com/business-functions/risk/our-insights/controlling-machine-learning-algorithms-and-their-biases)<br>
