@@ -8,4 +8,4 @@ A continuously updated list of organizations/groups working in the field to reac
 - [Harvard Berkman Klein Center for Internet & Society](https://cyber.harvard.edu/about)
 - [Data & Society](https://datasociety.ne)
 - [Tech & Society Solutions Lab](https://www.omidyar.com/our-work/tech-and-society-solutions-lab)
-- [Institute for the Future](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/) and its'[Digital Intelligence Lab](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/)
+- [Institute for the Future](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/) and its [Digital Intelligence Lab](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/)
