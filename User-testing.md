@@ -44,7 +44,7 @@ The subject hired a few people every year, but until recently it happened mainly
 
 Applied to several dozens of jobs. Believes that employers are flooded with applications, and therefore most applications aren’t even looked at. Acceptance rates for some positions are 1%, so how do you choose the right candidate? Subject thinks there is a systematic bias for wealthy people more than anything else. Subject would look at experience and projects first in an application then maybe school attended. Subject is knowledgeable in machine learning and is highly skeptical of applications such as Hirevue. He’d prefer to be evaluated by people, but the volume is too high for that. His feedback was that getting the machine learning bit of the project right will take the most time. 
 
-**Age 19, law student**
+**Age 19, history student**
 
 Was familiar with the use of algorithms in hiring (though not the specifics), but believed in-person reviews make for a more holistic assessment. She spoke of the law school's development center advising students to include certain keywors in their CVs to be picked up by automated algorithms during job search. The user recognized that algorithms could be biased, but was not sure how much of an issue this could become. She does not have any computer science education, yet thought it is important for people to understand the effect such algorithms can have on our lives, without needing to delve into the details of the technicalities. 
 
