@@ -46,5 +46,11 @@ Applied to several dozens of jobs. Believes that employers are flooded with appl
 
 **Age 19, history student**
 
-Was familiar with the use of algorithms in hiring (though not the specifics), but believed in-person reviews make for a more holistic assessment. She spoke of the law school's development center advising students to include certain keywors in their CVs to be picked up by automated algorithms during job search. The user recognized that algorithms could be biased, but was not sure how much of an issue this could become. She does not have any computer science education, yet thought it is important for people to understand the effect such algorithms can have on our lives, without needing to delve into the details of the technicalities. 
+Was familiar with the use of algorithms in hiring (though not the specifics), but believed in-person reviews make for a more holistic assessment. She spoke of the law school's development center advising students to include certain keywords in their CVs to be picked up by automated algorithms during job search. The user recognized that algorithms could be biased, but was not sure how much of an issue this could become. She does not have any computer science education, yet thought it is important for people to understand the effect such algorithms can have on our lives, without needing to delve into the details of the technicalities. 
 
+-------------
+*Lessons Learned*
+- Important to explain how this is relevant to people even if they aren't applying for a job online.
+- Must maintain balance between highlighting accountability in tech & creating distrust
+- Knowledge of how the current automated hiring process varies really greatly
+- People want to know what the solutions could be -- link to current research being done, experts' opinions, etc
