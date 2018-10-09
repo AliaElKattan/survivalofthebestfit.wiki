@@ -29,6 +29,7 @@ A continuously updated collection of the work we're looking at - including resea
 ### Research Papers
 * [Addressing bias in machine learning algorithms: A pilot study on emotion recognition for intelligent systems](https://ieeexplore.ieee.org/document/8025197/)<br>
 * [Ethics and Bias in Machine Learning: A Technical Study of What Makes Us “Good”](https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1042&context=jj_etds)<br>
+* [Attacking Discrimination in ML] (https://research.google.com/bigpicture/attacking-discrimination-in-ml/)<br>
 
 # Solutions/Steps Forward
 
