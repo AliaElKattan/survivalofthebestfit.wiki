@@ -34,3 +34,4 @@ A continuously updated collection of the work we're looking at - including resea
 # Solutions/Steps Forward
 
 * [[HBR] Liberal Arts Majors are the Future of the Tech Indsutry](https://hbr.org/2017/07/liberal-arts-in-the-data-age): on including non-tech experts in tech's decision making processes <br>
+[On Diversity in Tech](https://www.fastcompany.com/90259821/the-answer-to-techs-ethical-problems-is-greater-diversity)
