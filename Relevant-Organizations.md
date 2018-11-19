@@ -1,7 +1,7 @@
 A continuously updated list of organizations/groups working in the field to reach out to/follow/learn from:
 
-- [AI Now Institute](https://ainowinstitute.org)
-- [Algorithmic Justice League](https://www.ajlunited.org/)
+- [AI Now Institute](https://ainowinstitute.org) (NYU)
+- [Algorithmic Justice League](https://www.ajlunited.org/): algorithmic bias
 - [ProPublica](https://www.propublica.org/series/machine-bias/p2)
 - [Open AI](https://openai.com)
 - [MIT Center for Civic Media](https://civic.mit.edu/)
@@ -9,3 +9,4 @@ A continuously updated list of organizations/groups working in the field to reac
 - [Data & Society](https://datasociety.net)
 - [Tech & Society Solutions Lab](https://www.omidyar.com/our-work/tech-and-society-solutions-lab)
 - [Institute for the Future](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/) and its [Digital Intelligence Lab](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/)
+- [Doteveryone](https://doteveryone.org.uk/): independent UK-based think tank exploring responsible tech
