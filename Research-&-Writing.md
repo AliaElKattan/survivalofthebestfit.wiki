@@ -1,7 +1,9 @@
 A continuously updated collection of the work we're looking at - including research & articles written on the topic to read, learn from, cite, and refer back to:
 # Recruitment & Bias
 ### Articles
-* [[FT] Unconscious bias hinders diversity recruitment](https://www.ft.com/content/b6065b00-d340-11e6-b06b-680c49b4b4c0)<br>
+* [[FT] Unconscious bias hinders diversity recruitment](https://www.ft.com/content/b6065b00-d340-11e6-b06b-680c49b4b4c0)
+[Wanted: The ‘perfect babysitter.’ Must pass AI scan for respect and attitude.](https://www.washingtonpost.com/technology/2018/11/16/wanted-perfect-babysitter-must-pass-ai-scan-respect-attitude/?utm_term=.00d9bfa3c3e4)
+<br>
 ### Research Papers
 * [Hiring Strategies, Racial Bias, and Inner-City Workers](https://academic.oup.com/socpro/article-abstract/38/4/433/1611541)<br>
 * [Effects of Facial Attractiveness, Gender, and Competence of Applicants on Job Recruitment](https://econtent.hogrefe.com/doi/abs/10.1024/1421-0185.68.1.33)<br>
