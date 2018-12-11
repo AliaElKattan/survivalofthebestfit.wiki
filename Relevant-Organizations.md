@@ -10,3 +10,5 @@ A continuously updated list of organizations/groups working in the field to reac
 - [Tech & Society Solutions Lab](https://www.omidyar.com/our-work/tech-and-society-solutions-lab)
 - [Institute for the Future](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/) and its [Digital Intelligence Lab](http://www.iftf.org/partner-with-iftf/research-labs/digital-intelligence-lab/)
 - [Doteveryone](https://doteveryone.org.uk/): independent UK-based think tank exploring responsible tech
+- [Upturn](https://www.upturn.org/): based in D.C. "promotes equity and justice in the 
+design, governance, and use of digital technology"
