@@ -1,5 +1,8 @@
 A continuously updated collection of the work we're looking at - including research & articles written on the topic to read, learn from, cite, and refer back to:
 # Recruitment & Bias
+
+the must-read: [Upturn's new report](https://www.upturn.org/reports/2018/hiring-algorithms/) on bias in hiring algorithms.
+
 ### Articles
 * [[FT] Unconscious bias hinders diversity recruitment](https://www.ft.com/content/b6065b00-d340-11e6-b06b-680c49b4b4c0)
 [Wanted: The ‘perfect babysitter.’ Must pass AI scan for respect and attitude.](https://www.washingtonpost.com/technology/2018/11/16/wanted-perfect-babysitter-must-pass-ai-scan-respect-attitude/?utm_term=.00d9bfa3c3e4)
