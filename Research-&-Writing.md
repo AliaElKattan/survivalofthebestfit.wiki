@@ -31,7 +31,6 @@ the must-read: [Upturn's new report](https://www.upturn.org/reports/2018/hiring-
 * [Big Brother's Blind Spot](https://thebaffler.com/salvos/big-brothers-blind-spot-mcneil): highlights the importance of being aware of the nuance associated with bias and inclusion.<br>
 * [Mozilla's Internet Health Report 2018](https://internethealthreport.org/2018/)<br>
 ** [IHR 18: Intelligent Machines Aren't Always Right](https://internethealthreport.org/2018/intelligent-machines-arent-always-right/)
-* [AI Now's Algorithmic Impact Assessment](https://ainowinstitute.org/aiareport2018.pdf)
 
 ### Research Papers
 * [Addressing bias in machine learning algorithms: A pilot study on emotion recognition for intelligent systems](https://ieeexplore.ieee.org/document/8025197/)<br>
@@ -40,5 +39,6 @@ the must-read: [Upturn's new report](https://www.upturn.org/reports/2018/hiring-
 
 # Solutions/Steps Forward
 
+* [AI Now's Algorithmic Impact Assessment](https://ainowinstitute.org/aiareport2018.pdf)
 * [[HBR] Liberal Arts Majors are the Future of the Tech Indsutry](https://hbr.org/2017/07/liberal-arts-in-the-data-age): on including non-tech experts in tech's decision making processes <br>
 [On Diversity in Tech](https://www.fastcompany.com/90259821/the-answer-to-techs-ethical-problems-is-greater-diversity)
