@@ -14,6 +14,7 @@ the must-read: [Upturn's new report](https://www.upturn.org/reports/2018/hiring-
 * [Tackling Unconscious Bias in Hiring Practices](https://heinonline.org/HOL/LandingPage?handle=hein.journals/nylr82&div=28&id=&page=)<br>
 * [The Effects of Sex and Gender on Recruitment](https://journals.aom.org/doi/abs/10.5465/amr.1987.4306737)
 * [Are Emily and Greg More Employable than Lakisha and Jamal? A Field Experiment on Labor Market Discrimination](https://www.google.ae/search?q=nber+experiment+white+sounding+names&rlz=1C1GCEB_enAE797AE797&oq=nber+experiment+white+sounding+names&aqs=chrome..69i57j69i60l5.3153j0j7&sourceid=chrome&ie=UTF-8)
+* [https://arxiv.org/pdf/1807.11714.pdf](Gender Bias in NLP)
 
 # Algorithmic Bias
 ### Articles & Reports
