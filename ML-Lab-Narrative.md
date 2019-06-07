@@ -48,7 +48,6 @@ When showing the dataset inspector, we need to track which stage in the narrativ
 - state.js (in `~/public/game/controllers/common/state`)
 ```js
 const store = {
-    ...
     'ml-narrative-stage': Number(0),
 };
 
