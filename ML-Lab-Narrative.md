@@ -51,8 +51,8 @@ const store = {
     'ml-narrative-stage': Number(0),
 };
 
-const set = (prop, value) => store[prop] = value;
-const get = (prop) => return store[prop];
+export const set = (prop, value) => store[prop] = value;
+export const get = (prop) => return store[prop];
 ```
 - ml narrator
 ```js
