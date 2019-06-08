@@ -28,7 +28,7 @@
    These stats are meant to reinforce the idea that the bias is present (the ratio statistic should show the yellow people are being favored).
 - again, you click on the message box to respond to the investor (e.g. "Indeed, the algorithm is favoring yellow people"
 
-====================
+=== ADDITION CHECK HERE =================
 - in the analysis step we want to point out the difference between the data that the machine was trained on vs what we are evaluating now (to show the initial dataset was biased due to historical reasons)
 - as a result, showing the analysis cards in the current data inspector doesn't make too much sense, since we can only see the currently evaluated candidates and I don't think we can refer back to the people you hired out of nowhere.
 - I thought putting the analysis into a more "transition stage" type of conversation makes more sense.
